@@ -1,0 +1,19 @@
+main{
+    display: flex;
+    background-color: blue;
+    justify-content: space-between;
+}
+
+.mainpt1{
+     background-color: red;
+}
+
+.mainpt2{
+    display: flex;
+    background-color: green;
+}
+ul{
+display: flex;
+flex-direction: row;
+gap: 20px;
+}
